@@ -1,0 +1,14 @@
+C:\Users\matve\Documents\Final-prolect\bin\Debug\net10.0\Final-prolect.exe
+C:\Users\matve\Documents\Final-prolect\bin\Debug\net10.0\Final-prolect.deps.json
+C:\Users\matve\Documents\Final-prolect\bin\Debug\net10.0\Final-prolect.runtimeconfig.json
+C:\Users\matve\Documents\Final-prolect\bin\Debug\net10.0\Final-prolect.dll
+C:\Users\matve\Documents\Final-prolect\bin\Debug\net10.0\Final-prolect.pdb
+C:\Users\matve\Documents\Final-prolect\obj\Debug\net10.0\Final-prolect.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matve\Documents\Final-prolect\obj\Debug\net10.0\Final-prolect.AssemblyInfoInputs.cache
+C:\Users\matve\Documents\Final-prolect\obj\Debug\net10.0\Final-prolect.AssemblyInfo.cs
+C:\Users\matve\Documents\Final-prolect\obj\Debug\net10.0\Final-prolect.csproj.CoreCompileInputs.cache
+C:\Users\matve\Documents\Final-prolect\obj\Debug\net10.0\Final-prolect.dll
+C:\Users\matve\Documents\Final-prolect\obj\Debug\net10.0\refint\Final-prolect.dll
+C:\Users\matve\Documents\Final-prolect\obj\Debug\net10.0\Final-prolect.pdb
+C:\Users\matve\Documents\Final-prolect\obj\Debug\net10.0\Final-prolect.genruntimeconfig.cache
+C:\Users\matve\Documents\Final-prolect\obj\Debug\net10.0\ref\Final-prolect.dll
